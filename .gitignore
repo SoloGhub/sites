@@ -1,0 +1,40 @@
+# ملفات الدخول والمفاتيح: ممنوعة دايمًا
+.env
+.env.*
+!.env.example
+auth.json
+credentials*
+secrets*
+*.pem
+*.key
+*.p12
+id_rsa*
+id_ed25519*
+
+# مستندات ممكن يكون فيها بيانات عملاء أو ورق خاص.
+# لو Solo وافق على ملف معين، ضيف سطر في آخر الملف يبدأ بـ ! وبعده مسار الملف.
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*.ppt
+*.pptx
+*.pages
+*.numbers
+*.eml
+*.msg
+*.zip
+*.sqlite
+*.db
+
+# ملفات بتتعمل لوحدها
+.DS_Store
+node_modules/
+__pycache__/
+.venv/
+dist/
+build/
+CLAUDE.local.md
+.claude/settings.local.json
